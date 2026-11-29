@@ -104,8 +104,66 @@ table.pt td,table.pt th{border-bottom:1px solid #e3e6e1;padding:8px 6px;text-ali
 @keyframes pulse{from{box-shadow:0 0 0 0 rgba(31,107,58,.5)}to{box-shadow:0 0 0 14px rgba(31,107,58,0)}}
 .ai .bubble{background:var(--g2);border-radius:18px;padding:18px;font-size:25px;min-height:120px}
 .ai .hint{color:var(--muted);font-size:16px;margin-top:10px}
+/* together: park x Taiwanese AI */
+@media (min-width:640px){.tile.wide{grid-column:span 2}}
+.tile.wide{background:linear-gradient(100deg,var(--g),#2f8a50);color:#fff}
+.tile.wide .em{background:rgba(255,255,255,.18)}.tile.wide span{color:#e9f6ec}
+.duo{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:270px;border-radius:22px;overflow:hidden;margin:18px 0 14px;background:#123d24}
+.duo .l{background:url(img/entrance.jpg) center/cover}
+.duo .r{display:grid;place-items:center;padding:20px 24px 70px}
+.duo .wave{width:100%;max-width:420px;height:130px}
+.duo .wave rect{fill:var(--gold);transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference){.duo .wave rect{animation:wv 1.6s ease-in-out infinite alternate}}
+@keyframes wv{from{transform:scaleY(.55)}to{transform:scaleY(1)}}
+.duo .x{position:absolute;left:50%;top:44%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;background:var(--gold);color:#2f2200;display:grid;place-items:center;font-size:40px;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+.duo .nm{position:absolute;bottom:0;width:50%;padding:46px 18px 14px;text-align:center;color:#fff;font-size:26px;font-weight:700;line-height:1.3;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.duo .nm small{display:block;font-size:17px;font-weight:400;color:#ffe08a}
+.duo .n1{left:0}.duo .n2{right:0}
+.sec{color:var(--g);font-size:30px;line-height:1.35;margin:34px 4px 10px}
+.say{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;border:0;border-left:6px solid var(--g);background:var(--card);border-radius:14px;padding:14px 18px;margin:0 0 10px;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.say .spk{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--g2);font-size:18px}
+.say .t{display:block;font-size:23px;line-height:1.5}.say .z{display:block;color:var(--muted);font-size:17px;line-height:1.5;margin-top:2px}
+.say:hover{background:#f6faf7}.say.on{background:#fff3c4;border-left-color:var(--gold)}
+.say.big{border-left-color:var(--gold)}.say.big .t{font-size:32px;font-weight:700;color:var(--g);line-height:1.4}.say.big .z{font-size:19px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px;margin:14px 0}
+.dev{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.07)}
+.dev>h4{margin:0;padding:16px 20px;color:#fff;font-size:26px;line-height:1.3;background:var(--g)}.dev.v>h4{background:var(--brick)}
+.dev>h4 small{display:block;font-size:18px;font-weight:400;opacity:.95}
+.dev .in{padding:14px 16px 16px}.dev .say{box-shadow:none;background:#f7f5ef}.dev .say:hover{background:#f1eee4}.dev .say.on{background:#fff3c4}.dev.v .say{border-left-color:var(--brick)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:2px 0 12px;font-size:17px;font-weight:700}
+.flow span{background:#f6e7e2;color:#7d2f1d;border-radius:999px;padding:6px 14px;white-space:nowrap}.flow i{font-style:normal;color:var(--brick)}
+.it{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;border:0;background:transparent;border-top:1px solid #ece8dd;padding:11px 2px;color:var(--ink)}
+.it b{display:block;font-size:20px;line-height:1.35}.it .d{display:block;font-size:17px;color:var(--muted);line-height:1.45}
+button.it b:after{content:" ›";color:var(--brick)}button.it:hover b{text-decoration:underline}
+.chip{flex:none;min-width:86px;text-align:center;border-radius:999px;padding:4px 10px;font-size:15px;font-weight:700;margin-top:2px}
+.chip.ok{background:#dff2e5;color:#14532d}.chip.ts{background:#ffedc2;color:#714700}.chip.pl{background:#e6e8ee;color:#3c4456}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:4px 4px 0;font-size:16px;color:var(--muted)}.legend .chip{margin:0 6px 0 0}
+.arch{margin:12px 0 4px}
+.ly{display:grid;grid-template-columns:250px 1fr;background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.ly .lb{background:#e9ece6;padding:14px 18px;display:flex;flex-direction:column;justify-content:center;font-size:22px;font-weight:700;line-height:1.3;color:var(--ink)}
+.ly .lb small{font-size:16px;font-weight:400;color:var(--muted)}
+.ly .ct{padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;font-size:18px}
+.ly .ct span{background:#f3f1ea;border-radius:10px;padding:5px 12px;line-height:1.4}
+.ly.me{outline:4px solid var(--gold);outline-offset:-1px}.ly.me .lb{background:var(--g);color:#fff}.ly.me .lb small{color:#ffe08a;font-weight:700}.ly.me .ct span{background:var(--g2)}
+.ar{text-align:center;color:var(--gold);font-size:20px;line-height:1.1;padding:3px 0}
+.loop{margin-top:10px;border:2px dashed var(--g);border-radius:14px;padding:12px 18px;font-size:18px;line-height:1.5;background:#f4faf6}.loop b{color:var(--g)}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:12px 0}
+.g4{background:var(--card);border-radius:16px;padding:16px 18px;box-shadow:0 2px 8px rgba(0,0,0,.06);border-top:5px solid var(--gold)}
+.g4 b{display:block;font-size:22px;color:var(--g);line-height:1.35}.g4 span{display:block;font-size:17px;color:var(--ink);line-height:1.5;margin-top:4px}
+.g4 ul{margin:6px 0 0;padding-left:1.15em;font-size:17px;line-height:1.5}.g4 li{margin:3px 0}
+.help{background:linear-gradient(150deg,#174f2b,var(--g));border-radius:22px;padding:22px 22px 24px;color:#fff;margin:14px 0}
+.steps4{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:6px}
+.st{background:#fff;color:var(--ink);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.st .no{display:flex;align-items:center;gap:10px;font-size:17px;color:var(--brick);font-weight:700}.st .no i{flex:none;font-style:normal;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#2f2200;font-size:21px}
+.st b{font-size:22px;line-height:1.35}.st p{margin:0;font-size:17px;color:var(--muted);line-height:1.5;flex:1}
+.st .btn{width:100%}.st img{width:120px;height:120px;image-rendering:pixelated;align-self:center;display:none}
+body.kiosk .st img{display:block}body.kiosk .st .share{display:none}
+.hero .more{margin-top:12px}
 footer{margin-top:30px;padding:18px;border-top:1px solid #e2ddd0;color:var(--muted);font-size:15px;text-align:center}
 @media (max-width:760px){
+ .duo{min-height:210px}.duo .x{width:56px;height:56px;margin:-28px 0 0 -28px;font-size:30px}.duo .nm{font-size:19px;padding:34px 8px 10px}.duo .nm small{font-size:14px}.duo .r{padding:10px 12px 60px}.duo .wave{height:84px}
+ .sec{font-size:25px}.say{padding:12px 14px;gap:10px}.say .t{font-size:20px}.say .z{font-size:16px}.say.big .t{font-size:24px}.say .spk{width:32px;height:32px}
+ .two{grid-template-columns:1fr}.ly{grid-template-columns:1fr}.ly .lb{padding:10px 16px}.chip{min-width:76px;font-size:14px}
  body{font-size:18px}.top{gap:8px;padding:8px 12px}.top .home{white-space:nowrap;padding:6px 10px;font-size:16px}.top .name{font-size:18px}.top .name small{display:none}.top .badge{font-size:13px;padding:3px 10px}
  .hero{min-height:300px}.hero .in{padding:28px 20px}.hero h1{font-size:32px}.hero .sub{font-size:20px}
  .ln{font-size:20px}.talk{grid-template-columns:1fr}.ai{position:static}.ph h2{font-size:26px}.code{font-size:40px}
@@ -127,9 +185,11 @@ footer{margin-top:30px;padding:18px;border-top:1px solid #e2ddd0;color:var(--mut
     <div class="sub">迎接 AI 台語新時代</div>
     <div class="sub2">AI 協助學台語 —— 每一頁攏會當聽台語</div>
     <div class="play"><button class="btn y" onclick="playPage('01')"><span class="ic">▶</span>聽 AI 用台語介紹園區</button></div>
+    <div class="more"><button class="btn w" onclick="go('together')">園區 × 台語 AI，做伙推展 ›</button></div>
   </div></div>
   <div class="ev"><b>12月5日（六）院兜講台語</b><span>14:00–17:00｜創意市集＆趣味手作、精彩表演、台灣俗語謎、園區寫生</span></div>
   <div class="tiles">
+    <button class="tile wide" onclick="go('together')"><div class="em">🤝</div><div><b>園區 × 台語 AI，做伙推展</b><span>阮咧發展啥物？架構是啥？你會當按怎支持？</span></div></button>
     <button class="tile" onclick="go('park')"><div class="em">🏡</div><div><b>台語文創意園區介紹</b><span>園區的由來佮使命</span></div></button>
     <button class="tile" onclick="go('venues')"><div class="em">🏛️</div><div><b>各場館介紹</b><span>圖片、文字加台語語音</span></div></button>
     <button class="tile" onclick="go('family')"><div class="em">👨‍👩‍👧</div><div><b>台語家庭推薦及加入</b><span>文化部計畫｜推薦碼 CF115</span></div></button>
@@ -138,6 +198,95 @@ footer{margin-top:30px;padding:18px;border-top:1px solid #e2ddd0;color:var(--mut
     <button class="tile" onclick="go('talk')"><div class="em">🗣️</div><div><b>跟 AI 講兩句台語</b><span>點問題，AI 用台語回答</span></div></button>
   </div>
   <div class="take"><img src="img/qr_site.png" alt="導覽網站 QR code"><div><b>用手機掃描，帶回家繼續聽</b><span>chernben-git.github.io/taigibun</span></div></div>
+</section>
+
+<!-- TOGETHER -->
+<section class="page" id="p-together">
+  <div class="duo">
+    <div class="l"></div>
+    <div class="r"><svg class="wave" id="WAVE" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+    <div class="nm n1">台語文創意園區<small>舞台</small></div>
+    <div class="nm n2">台語 AI<small>幫手</small></div>
+    <div class="x" aria-hidden="true">×</div>
+  </div>
+  <button class="say big" data-k="07" data-i="0"></button>
+  <div class="bar"><button class="btn g" onclick="playPage('07')">▶ 聽台語</button><button class="btn o" onclick="stopAudio()">■ 停</button><span class="note">點任何一塊，就唸彼塊</span></div>
+
+  <h3 class="sec">阮咧發展的兩項</h3>
+  <button class="say" data-k="07" data-i="1"></button>
+  <div class="bar" style="margin:0 0 12px"><button class="btn o" onclick="go('park')">園區的由來 ›</button><button class="btn o" onclick="go('venues')">看各場館 ›</button></div>
+  <button class="say" data-k="07" data-i="2"></button>
+  <div class="two">
+    <div class="dev"><h4>台語 AI 自動化<small>替你做</small></h4><div class="in">
+      <button class="say" data-k="07" data-i="3"></button>
+      <button class="it" onclick="playVideo('videos/demo_park.mp4')"><span class="chip ok">會當用</span><span><b>朗讀、拍台文</b><span class="d">台語唸出來，Word 一字一字拍</span></span></button>
+      <button class="it" onclick="playVideo('videos/song_baguashan.mp4')"><span class="chip ok">會當用</span><span><b>照台語聲調寫曲</b><span class="d">〈八卦山的台語聲〉，唱起來袂倒字</span></span></button>
+      <div class="it"><span class="chip ok">會當用</span><span><b>傳 LINE、整理文件</b><span class="d">AI 先拍好，檢查了才送出去</span></span></div>
+      <button class="it" onclick="go('venues')"><span class="chip ok">會當用</span><span><b>AI 台語導覽</b><span class="d">園區十三个所在，逐項攏會當聽台語</span></span></button>
+      <div class="it"><span class="chip ts">測試中</span><span><b>自動剪影片、上字幕</b><span class="d">對談錄了，AI 家己剪、家己排字</span></span></div>
+      <div class="it"><span class="chip ts">測試中</span><span><b>台語家庭報名幫手</b><span class="d">自動填資料，資料只存佇家己的手機</span></span></div>
+      <div class="it"><span class="chip pl">規劃中</span><span><b>店家、社區的台語服務</b><span class="d">菜單、廣告、通知，用台語講一聲</span></span></div>
+    </div></div>
+    <div class="dev v"><h4>台語 AI 語音交談<small>聽你講、陪你學</small></h4><div class="in">
+      <button class="say" data-k="07" data-i="4"></button>
+      <div class="flow"><span>你講台語</span><i>→</i><span>AI 聽</span><i>→</i><span>AI 想</span><i>→</i><span>用台語應你</span></div>
+      <button class="it" onclick="go('talk')"><span class="chip ok">會當用</span><span><b>跟 AI 講兩句</b><span class="d">點問題，AI 用台語回答</span></span></button>
+      <button class="it" onclick="go('line')"><span class="chip ok">會當用</span><span><b>咱兜的台語 LINE</b><span class="d">AI 對話、聽台語、逐工學</span></span></button>
+      <div class="it"><span class="chip ts">12/5 現場</span><span><b>AI 對談站</b><span class="d">佇園區對麥克風講，AI 用台語應你</span></span></div>
+      <div class="it"><span class="chip ts">測試中</span><span><b>台語白板</b><span class="d">講道、上課的即時字幕、翻譯、分場收聽</span></span></div>
+      <div class="it"><span class="chip pl">規劃中</span><span><b>手機對話翻譯</b><span class="d">台語、華語、英語，一來一去</span></span></div>
+      <div class="it"><span class="chip pl">研究中</span><span><b>閣較自然的台語聲</b><span class="d">未來請志工錄音，愛簽同意書</span></span></div>
+    </div></div>
+  </div>
+  <button class="say" data-k="07" data-i="5"></button>
+  <div class="legend"><span><span class="chip ok">會當用</span>已經做好</span><span><span class="chip ts">測試中</span>做好，咧試</span><span><span class="chip pl">規劃中</span>欲做，猶未做</span></div>
+
+  <h3 class="sec">阮的架構：對政策到厝內，一條線</h3>
+  <button class="say" data-k="07" data-i="6"></button>
+  <button class="say" data-k="07" data-i="7"></button>
+  <div class="arch">
+    <div class="ly"><div class="lb">政策佮標準</div><div class="ct"><span>文化部：台語家庭、國家語言</span><span>教育部：推薦用字、台羅拼音、辭典</span></div></div>
+    <div class="ar" aria-hidden="true">▼</div>
+    <div class="ly"><div class="lb">核心技術</div><div class="ct"><span>陽明交大、長問科技：台語辨識、台語語音</span><span>AI 大模型：理解、回答</span></div></div>
+    <div class="ar" aria-hidden="true">▼</div>
+    <div class="ly me"><div class="lb">台語 AI 服務<small>★ 咱兜的台語</small></div><div class="ct"><span>語音交談</span><span>自動化</span><span>LINE 平台</span><span>導覽網站</span><span>台語白板</span></div></div>
+    <div class="ar" aria-hidden="true">▼</div>
+    <div class="ly me"><div class="lb">基地佮舞台<small>★ 台語文創意園區</small></div><div class="ct"><span>展示體驗</span><span>課程培訓</span><span>台文審稿</span><span>志工佮活動</span></div></div>
+    <div class="ar" aria-hidden="true">▼</div>
+    <div class="ly"><div class="lb">逐家的生活</div><div class="ct"><span>厝內</span><span>學校</span><span>教會</span><span>社區</span><span>店家</span><span>新住民、海外</span></div></div>
+    <div class="loop"><b>↺ 閣轉來：</b>逐家的聲音佮意見，有簽同意書、有人審過，才予 AI 學，後擺講了閣較好。</div>
+  </div>
+
+  <h3 class="sec">無人教，AI 會當倚靠</h3>
+  <button class="say" data-k="07" data-i="8"></button>
+  <button class="say" data-k="07" data-i="9"></button>
+  <div class="grid4">
+    <div class="g4"><b>逐時攏佇咧</b><span>透早抑是半暝，攏會當練。</span></div>
+    <div class="g4"><b>袂笑你</b><span>講毋著無要緊，閣講一擺就好。</span></div>
+    <div class="g4"><b>無人教嘛會當學</b><span>厝內無人講、外地、海外，攏有伴。</span></div>
+    <div class="g4"><b>有人把關</b><span>用教育部推薦用字，有人審稿，講毋著就改。</span></div>
+  </div>
+  <button class="say" data-k="07" data-i="10"></button>
+
+  <h3 class="sec">這馬行到佗位，後擺欲行去佗位</h3>
+  <div class="grid4">
+    <div class="g4"><b>2026　今年</b><ul><li>咱兜的台語 LINE 平台</li><li>AI 導覽網站，逐頁攏會當聽台語</li><li>園區展示：朗讀、拍字、寫曲</li><li>12/5 院兜講台語：導覽站、AI 對談站</li></ul></div>
+    <div class="g4"><b>2027　規劃</b><ul><li>園區 AI 自動化佮台語課程</li><li>學校、教會、社區試辦</li><li>台語聲音志工（簽同意書）</li></ul></div>
+    <div class="g4"><b>以後　向望</b><ul><li>各縣市的場域攏有台語 AI</li><li>有各地腔口的台語聲</li><li>台語佮別的語言互相翻譯</li></ul></div>
+  </div>
+
+  <h3 class="sec">需要你支持，做伙推展</h3>
+  <button class="say" data-k="07" data-i="11"></button>
+  <div class="help">
+    <div class="steps4">
+      <div class="st"><div class="no"><i>1</i>逐家攏會當</div><b>加入咱兜的台語</b><p>LINE 掃一下，干焦寫你的名。</p><button class="btn g" onclick="go('line')">加入 LINE</button></div>
+      <div class="st"><div class="no"><i>2</i>有家庭的</div><b>報名台語家庭</b><p>文化部的計畫，推薦碼 CF115。</p><button class="btn g" onclick="go('family')">看按怎報名</button></div>
+      <div class="st"><div class="no"><i>3</i>少年人</div><b>分享這个網站</b><p>#迎接AI台語新時代<br>#咱兜的台語 #台語文創意園區</p><img src="img/qr_site.png" alt="導覽網站 QR code"><button class="btn y share" onclick="shareSite(this)">分享網站</button></div>
+      <div class="st"><div class="no"><i>4</i>機關、學校、教會、社區、店家</div><b>做伙推展台語 AI</b><p>想欲用台語 AI，抑是欲合作，12/5 請揣現場服務人員。</p><button class="btn y" onclick="go('ai')">先看實際展示</button></div>
+    </div>
+  </div>
+  <button class="say" data-k="07" data-i="12"></button>
+  <p class="note">規劃的內容會照實際情形調整。政策、補助佮獎勵，以文化部、教育部的公告為準。</p>
 </section>
 
 <!-- PARK -->
@@ -232,7 +381,8 @@ footer{margin-top:30px;padding:18px;border-top:1px solid #e2ddd0;color:var(--mut
 </section>
 
 <footer>台語文創意園區｜彰化市卦山路 18 號（國立彰化生活美學館斜對面）｜開放：週二至週日 09:00–17:00（週一休館不休園）｜04-7287363<br>
-本網站台語語音：陽明交大研發、長問科技授權之台語語音合成｜台語文稿仍在校對中</footer>
+本網站台語語音：陽明交大研發、長問科技授權之台語語音合成（AI 合成）｜台語文稿仍在校對中<br>
+製作：咱兜的台語（12/5 台語文創意園區展示用）。本網站不是政府機關網站，政策與活動以主辦單位公告為準。</footer>
 </main>
 
 <div id="vmodal"><video id="VID" controls playsinline></video><button class="btn w" onclick="closeVideo()">✕ 關閉</button></div>
@@ -282,6 +432,22 @@ function buildLines(k) {
 function esc(s) { return s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
 ['01', '03', '04', '05'].forEach(buildLines);
 
+// "together" page: each block shows one line (台文 + 華語) and reads only that line when tapped
+document.querySelectorAll('.say[data-k]').forEach(b => {
+  const l = C[b.dataset.k].lines[+b.dataset.i];
+  b.innerHTML = `<span class="spk" aria-hidden="true">🔊</span><span><span class="t">${esc(l.t)}</span>${l.z ? `<span class="z">${esc(l.z)}</span>` : ''}</span>`;
+  b.onclick = () => { playPage(b.dataset.k, +b.dataset.i); if (seq) seq.list = seq.list.slice(0, 1); };
+});
+$('WAVE').innerHTML = Array.from({ length: 30 }, (_, i) => {
+  const h = 14 + 78 * Math.abs(Math.sin(i * 0.55) * Math.cos(i * 0.21 + 0.4));
+  return `<rect x="${i * 10 + 2}" y="${(100 - h) / 2}" width="6" height="${h}" rx="3" style="animation-delay:${(i % 7) * 0.17}s"/>`;
+}).join('');
+function shareSite(btn) {
+  const u = 'https://chernben-git.github.io/taigibun/', t = '台語文創意園區 × 台語 AI，做伙推展台語 #迎接AI台語新時代 #咱兜的台語 #台語文創意園區';
+  if (navigator.share) { navigator.share({ title: '台語文創意園區 AI 導覽', text: t, url: u }).catch(() => {}); return; }
+  (navigator.clipboard ? navigator.clipboard.writeText(t + ' ' + u) : Promise.reject()).then(() => { btn.textContent = '網址抄好矣'; }, () => { btn.textContent = 'chernben-git.github.io/taigibun'; });
+}
+
 $('V02').innerHTML = C['02'].lines.map((l, i) => {
   const cut = l.t.indexOf('：'); const name = cut > 0 ? l.t.slice(0, cut) : '場館'; const body = cut > 0 ? l.t.slice(cut + 1) : l.t;
   const n = VENUE_PHOTOS[i] || 0, img = n ? venuePhoto(i, 1) : '';
@@ -300,11 +466,14 @@ function stepPhoto(d) { if (!pv) return; const n = VENUE_PHOTOS[pv.i]; pv.k = (p
 function closePhoto() { pv = null; $('pmodal').style.display = 'none'; $('PIMG').removeAttribute('src'); }
 addEventListener('keydown', e => { if (!pv) return; if (e.key === 'ArrowLeft') stepPhoto(-1); else if (e.key === 'ArrowRight') stepPhoto(1); else if (e.key === 'Escape') closePhoto(); });
 
-$('QS').innerHTML = QUESTIONS.map((q, i) => `<button class="q" data-i="${i}">${esc(q)}</button>`).join('');
+const QLIST = QUESTIONS.map((q, i) => ({ q, k: '06', i })).concat([
+  { q: '台語 AI 語音交談是啥物？', k: '07', i: 4 }, { q: '無人教，AI 敢會當倚靠？', k: '07', i: 8 },
+  { q: '園區佮咱兜的台語咧做啥物？', k: '07', i: 2 }, { q: '我會當按怎支持？', k: '07', i: 12 }]);
+$('QS').innerHTML = QLIST.map((x, i) => `<button class="q" data-i="${i}">${esc(x.q)}</button>`).join('');
 $('QS').onclick = e => {
   const b = e.target.closest('.q'); if (!b) return;
   document.querySelectorAll('.q.on').forEach(x => x.classList.remove('on')); b.classList.add('on');
-  const i = +b.dataset.i, l = C['06'].lines[i];
+  const i = +b.dataset.i, l = C[QLIST[i].k].lines[QLIST[i].i];
   $('BUB').textContent = l.t; $('AV').classList.add('talking');
   playList([{ wav: l.wav, idx: i }], idx => { if (idx < 0) $('AV').classList.remove('talking'); });
   if (innerWidth < 760) $('BUB').scrollIntoView({ block: 'center', behavior: 'smooth' });
@@ -315,7 +484,7 @@ function playVideo(src) { stopAudio(); $('VID').src = src; $('vmodal').style.dis
 function closeVideo() { $('VID').pause(); $('VID').removeAttribute('src'); $('VID').load(); $('vmodal').style.display = 'none'; }
 
 // ---------- router ----------
-const PAGES = ['home', 'park', 'venues', 'family', 'line', 'ai', 'talk'];
+const PAGES = ['home', 'together', 'park', 'venues', 'family', 'line', 'ai', 'talk'];
 function go(p) { location.hash = '#/' + p; }
 function route() {
   const p = (location.hash.match(/^#\/(\w+)/) || [])[1];
